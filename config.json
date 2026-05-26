@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatordalidate",
+        "uuid": 7626260,
+        "checksum": "hun5fm"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
